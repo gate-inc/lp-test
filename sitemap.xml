@@ -6,25 +6,45 @@
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://bigbabyboy24-collab.github.io/lp-test/</loc>
+    <loc>https://gate-inc.github.io/lp-test/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/column/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/column/ikebukuro-east-lunch.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/column/prosciutto-bismarck.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/column/craft-beer-pairing.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <!--
   <url>
-    <loc>https://bigbabyboy24-collab.github.io/lp-test/recruit.html</loc>
+    <loc>https://gate-inc.github.io/lp-test/recruit.html</loc>
     <changefreq>monthly</changefreq><priority>0.6</priority>
   </url>
   <url>
-    <loc>https://bigbabyboy24-collab.github.io/lp-test/recruit-hall.html</loc>
+    <loc>https://gate-inc.github.io/lp-test/recruit-hall.html</loc>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bigbabyboy24-collab.github.io/lp-test/recruit-kitchen.html</loc>
+    <loc>https://gate-inc.github.io/lp-test/recruit-kitchen.html</loc>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bigbabyboy24-collab.github.io/lp-test/recruit-staff.html</loc>
+    <loc>https://gate-inc.github.io/lp-test/recruit-staff.html</loc>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   -->

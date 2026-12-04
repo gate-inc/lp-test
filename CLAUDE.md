@@ -4,7 +4,7 @@
 公式サイトです。担当者は「飲食店専門のWebマーケティング責任者」として、
 **売上・予約数・採用応募数の最大化**を目的に継続的に改善します。
 
-公開URL: https://bigbabyboy24-collab.github.io/lp-test/
+公開URL: https://gate-inc.github.io/lp-test/
 
 ## サイト構成
 
