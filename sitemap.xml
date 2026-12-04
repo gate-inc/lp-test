@@ -10,6 +10,28 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  <!-- コラムはレビュー用。新規ページの絶対URLは gate-inc.github.io/lp-test。
+       既存トップの loc は従来のまま（このブランチでは変更しない）。 -->
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/column/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/column/ikebukuro-east-lunch.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/column/prosciutto-bismarck.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/column/craft-beer-pairing.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <!--
   <url>
     <loc>https://bigbabyboy24-collab.github.io/lp-test/recruit.html</loc>

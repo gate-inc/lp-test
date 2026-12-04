@@ -4,16 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>ニホンバシブルワリー 池袋店｜クラフトビールと本格イタリアン</title>
-<meta name="description" content="池袋駅東口より徒歩2分。厳選した12種のクラフトビールと、ビールとの相性を考え抜いた本格イタリアン。木の温もりを湛えた50席の店内で、静かなひとときをお過ごしください。ご予約は080-4116-7056。">
+<!-- レビュー用：title と description は SEO案のA。canonical / og:url / og:image は従来のURLのまま。承認前に main へマージしない。 -->
+<title>池袋駅東口徒歩2分｜クラフトビールと本格イタリアン｜ニホンバシブルワリー 池袋店</title>
+<meta name="description" content="池袋駅東口から徒歩2分、豊島区東池袋のニホンバシブルワリー 池袋店。日によって銘柄が変わる樽生クラフトビールと、イタリア産プロシュートに卵黄をからめる看板料理「生ハムビスマルク」をどうぞ。ランチは11時から。ネット予約は24時間受付。">
 <link rel="canonical" href="https://bigbabyboy24-collab.github.io/lp-test/">
 
 <!-- ===== OGP / Twitter Card =====
      公開URLを変更した場合は、og:url / og:image / canonical を差し替えてください -->
 <meta property="og:type" content="restaurant.restaurant">
 <meta property="og:site_name" content="ニホンバシブルワリー 池袋店">
-<meta property="og:title" content="ニホンバシブルワリー 池袋店｜クラフトビールと本格イタリアン">
-<meta property="og:description" content="池袋駅東口より徒歩2分。厳選した12種のクラフトビールと、本格イタリアンをご用意しております。">
+<meta property="og:title" content="池袋駅東口徒歩2分｜クラフトビールと本格イタリアン｜ニホンバシブルワリー 池袋店">
+<meta property="og:description" content="池袋駅東口から徒歩2分、豊島区東池袋のニホンバシブルワリー 池袋店。日によって銘柄が変わる樽生クラフトビールと、イタリア産プロシュートに卵黄をからめる看板料理「生ハムビスマルク」をどうぞ。ランチは11時から。ネット予約は24時間受付。">
 <meta property="og:url" content="https://bigbabyboy24-collab.github.io/lp-test/">
 <meta property="og:image" content="https://bigbabyboy24-collab.github.io/lp-test/images/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -21,8 +22,8 @@
 <meta property="og:image:alt" content="木のテーブルに置かれた生ハムビスマルク">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ニホンバシブルワリー 池袋店｜クラフトビールと本格イタリアン">
-<meta name="twitter:description" content="池袋駅東口より徒歩2分。厳選した12種のクラフトビールと、本格イタリアン。">
+<meta name="twitter:title" content="池袋駅東口徒歩2分｜クラフトビールと本格イタリアン｜ニホンバシブルワリー 池袋店">
+<meta name="twitter:description" content="池袋駅東口から徒歩2分、豊島区東池袋のニホンバシブルワリー 池袋店。日によって銘柄が変わる樽生クラフトビールと、イタリア産プロシュートに卵黄をからめる看板料理「生ハムビスマルク」をどうぞ。ランチは11時から。ネット予約は24時間受付。">
 <meta name="twitter:image" content="https://bigbabyboy24-collab.github.io/lp-test/images/og.jpg">
 <meta name="theme-color" content="#FBF9F5">
 
@@ -610,22 +611,6 @@ button { font: inherit; }
   .container { width: min(1120px, 100% - 4rem); }
   .narrow    { width: min(720px, 100% - 4rem); }
 
-  .nav-toggle { display: none; }
-  .nav {
-    position: static; display: flex; align-items: center; gap: 2rem;
-    max-height: none; padding: 0; overflow: visible;
-    background: none; backdrop-filter: none; -webkit-backdrop-filter: none;
-    border: 0; opacity: 1; visibility: visible;
-  }
-  .nav-list { display: flex; align-items: center; gap: 1.5rem; }
-  .nav-list a {
-    padding: 0; border: 0; font-size: .76rem; letter-spacing: .1em; color: var(--ink-2);
-    border-bottom: 1px solid transparent;
-    transition: color .45s var(--ease), border-color .45s var(--ease);
-  }
-  .nav-list a:hover { color: var(--ink); border-bottom-color: var(--bronze); }
-  .nav-cta { margin-top: 0; width: auto; min-height: 40px; padding: .5em 1.4em; font-size: .74rem; }
-
   .hero-facts li { padding: 2.25rem .5rem; }
   .hero-facts strong { font-size: 2.3rem; }
   .hero-facts span { font-size: .74rem; }
@@ -659,6 +644,30 @@ button { font: inherit; }
   .site-footer { padding-bottom: clamp(3.5rem, 10vw, 5rem); }
 
   .sticky-cta { display: none; }
+}
+
+/* =========================================================
+   1200px 以上：ナビゲーションを横並び
+   コラムを足すと 768px では項目が収まらないため、
+   それより狭い画面はメニューボタンのままにする。
+   ========================================================= */
+@media (min-width: 1200px) {
+  .nav-toggle { display: none; }
+  .nav {
+    position: static; display: flex; align-items: center; gap: 1.35rem;
+    max-height: none; padding: 0; overflow: visible;
+    background: none; backdrop-filter: none; -webkit-backdrop-filter: none;
+    border: 0; opacity: 1; visibility: visible;
+  }
+  .nav-list { display: flex; align-items: center; gap: 1.05rem; }
+  .nav-list a {
+    padding: 0; border: 0; font-size: .74rem; letter-spacing: .08em; color: var(--ink-2);
+    white-space: nowrap;
+    border-bottom: 1px solid transparent;
+    transition: color .45s var(--ease), border-color .45s var(--ease);
+  }
+  .nav-list a:hover { color: var(--ink); border-bottom-color: var(--bronze); }
+  .nav-cta { margin-top: 0; width: auto; min-height: 40px; padding: .5em 1.15em; font-size: .74rem; letter-spacing: .1em; }
 }
 
 /* =========================================================
@@ -698,6 +707,7 @@ button { font: inherit; }
         <li><a href="#interior">店内のご案内</a></li>
         <li><a href="#hospitality">ご宴会・貸切</a></li>
         <li><a href="#info">店舗のご案内</a></li>
+        <li><a href="column/">コラム</a></li>
       </ul>
       <a class="btn btn-primary nav-cta" href="https://yoyaku.toreta.in/ikbbrewery/" target="_blank" rel="noopener">ご予約</a>
     </nav>
@@ -1237,6 +1247,7 @@ button { font: inherit; }
       <a href="#hospitality">ご宴会・貸切</a>
       <a href="#reserve">ご予約</a>
       <a href="#info">店舗のご案内</a>
+      <a href="column/">コラム</a>
       <a href="recruit.html">採用情報</a>
     </nav>
   </div>
@@ -1284,7 +1295,7 @@ button { font: inherit; }
     }
   });
 
-  var mqDesktop = window.matchMedia('(min-width: 768px)');
+  var mqDesktop = window.matchMedia('(min-width: 1200px)');
   function onBreakpoint() { if (mqDesktop.matches) closeNav(); }
   if (mqDesktop.addEventListener) mqDesktop.addEventListener('change', onBreakpoint);
   else mqDesktop.addListener(onBreakpoint);
