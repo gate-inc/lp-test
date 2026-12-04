@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 竈門ご飯 松しまの下書き用。ルートの sitemap.xml とは別ファイル。公開時にインデックスへ載せる場合のみ参照する。 -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/matsushima/</loc>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/matsushima/column-1-ningyocho-kamado-lunch.html</loc>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/matsushima/column-2-ningyocho-izakaya.html</loc>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/matsushima/column-3-ningyocho-banquet.html</loc>
+  </url>
+</urlset>
