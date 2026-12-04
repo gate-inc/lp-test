@@ -2,7 +2,7 @@
 
 ニホンバシブルワリー 池袋店（NIHONBASHI BREWERY. 池袋店）のランディングページ。
 
-公開URL: https://bigbabyboy24-collab.github.io/lp-test/
+公開URL: https://gate-inc.github.io/lp-test/
 
 静的な HTML のみ。ビルド不要、依存パッケージなしです。
 

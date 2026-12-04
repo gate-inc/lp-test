@@ -5,4 +5,4 @@ Allow: /
 # でインデックスを止めています。実際の条件に差し替えたらそのメタタグを削除してください。
 # （ここでは Disallow しません。クロールを止めると noindex 自体が読まれないためです）
 
-Sitemap: https://bigbabyboy24-collab.github.io/lp-test/sitemap.xml
+Sitemap: https://gate-inc.github.io/lp-test/sitemap.xml
