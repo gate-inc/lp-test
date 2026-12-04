@@ -12,7 +12,9 @@
 
 ## プルリクエスト
 
-作成後、このファイルの「プルリクエスト」節を URL で更新する。
+https://github.com/gate-inc/lp-test/pull/3
+
+ドラフトのまま開いている。main にはマージしていない。
 
 ## トップページに適用した title と meta description（SEO案 A）
 
