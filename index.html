@@ -7,6 +7,11 @@
 <title>池袋駅東口徒歩2分｜クラフトビールと本格イタリアン｜ニホンバシブルワリー 池袋店</title>
 <meta name="description" content="池袋駅東口から徒歩2分、豊島区東池袋のニホンバシブルワリー 池袋店。常時十二種のクラフトビールと、イタリア産プロシュートに卵黄をからめる看板料理「生ハムビスマルク」をどうぞ。ランチは11時から。ネット予約は24時間受付。">
 <link rel="canonical" href="https://gate-inc.github.io/lp-test/">
+<link rel="alternate" hreflang="ja" href="https://gate-inc.github.io/lp-test/">
+<link rel="alternate" hreflang="en" href="https://gate-inc.github.io/lp-test/en/">
+<link rel="alternate" hreflang="zh-Hans" href="https://gate-inc.github.io/lp-test/zh/">
+<link rel="alternate" hreflang="ko" href="https://gate-inc.github.io/lp-test/ko/">
+<link rel="alternate" hreflang="x-default" href="https://gate-inc.github.io/lp-test/">
 
 <!-- ===== OGP / Twitter Card =====
      公開URLを変更した場合は、og:url / og:image / canonical を差し替えてください -->
@@ -34,7 +39,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&display=swap">
 
 <!-- ===== 構造化データ（Restaurant） =====
-     要確認：営業時間・電話番号・予算はオープン時点の情報です。最新の内容にご更新ください。
+     営業時間は食べログの表記に合わせています。祝前日が日曜にあたる場合の延長は、本文の営業時間を正とします。
      geo の緯度経度は住所からの概算値のため、正確な値に差し替えてください。 -->
 <script type="application/ld+json">
 {
@@ -51,7 +56,7 @@
   ],
   "telephone": "+81-80-4116-7056",
   "servesCuisine": ["イタリア料理", "クラフトビール", "ピザ", "パスタ"],
-  "priceRange": "¥1,000〜¥4,000",
+  "paymentAccepted": "VISA, Master, PayPay",
   "currenciesAccepted": "JPY",
   "address": {
     "@type": "PostalAddress",
@@ -82,13 +87,12 @@
     "result": { "@type": "FoodEstablishmentReservation", "name": "座席のご予約" }
   },
   "sameAs": [
-    "https://www.instagram.com/ikbbrewery/",
+    "https://www.instagram.com/nihonbashi_brewery_ikb/",
+    "https://x.com/ikbbrewery",
     "https://tabelog.com/tokyo/A1305/A130501/13305524/"
   ],
   "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "11:00", "closes": "15:00" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "17:00", "closes": "23:00" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "11:00", "closes": "23:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "11:00", "closes": "23:00" },
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday","PublicHolidays"], "opens": "11:00", "closes": "22:00" }
   ]
 }
@@ -189,6 +193,9 @@ button { font: inherit; }
   padding: .8rem 1.25rem; background: var(--ink); color: var(--paper);
 }
 .skip-link:focus { left: 0; }
+.lang-switch { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: 0 0 1.25rem; font-size: .75rem; letter-spacing: .08em; }
+.lang-switch a { color: var(--ink-2); border-bottom: 1px solid var(--line); }
+.lang-switch a[aria-current="page"] { color: var(--bronze-deep); border-bottom-color: var(--bronze); }
 
 .note { margin-top: 1.75rem; color: var(--ink-3); font-size: .76rem; line-height: 1.95; }
 
@@ -723,6 +730,12 @@ button { font: inherit; }
   <section class="hero" id="top">
     <div class="container">
       <div class="hero-head">
+        <nav class="lang-switch" aria-label="言語">
+          <a href="./" hreflang="ja" lang="ja" aria-current="page">日本語</a>
+          <a href="en/" hreflang="en" lang="en">English</a>
+          <a href="zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+          <a href="ko/" hreflang="ko" lang="ko">한국어</a>
+        </nav>
         <h1 class="hero-ja">
           <span class="hero-en">Nihonbashi Brewery</span>
           十二種のクラフトビールと、<br>本格イタリアン。
@@ -927,7 +940,7 @@ button { font: inherit; }
         </article>
       </div>
 
-      <p class="note">※ 掲載のお品書きは一例です。内容・価格は変更になる場合がございます。</p>
+      <p class="note">※ 掲載のお品書きは一例です。内容は変更になる場合がございます。</p>
 
       <!-- ▼ 差し替え箇所：お料理の一例 8点（900×675 / 4:3）
            要確認：キャプションは写真から見たままを記した説明文です。
@@ -971,7 +984,7 @@ button { font: inherit; }
         </figure>
       </div>
 
-      <p class="note">※ 写真は一例です。お品書きの正式な品名・価格は店頭にてご確認くださいませ。</p>
+      <p class="note">※ 写真は一例です。お品書きの正式な品名は店頭にてご確認くださいませ。</p>
     </div>
   </section>
 
@@ -995,13 +1008,14 @@ button { font: inherit; }
             ピザ・パスタには、おかわり自由のスムージーとサラダをお付けしております。
           </p>
           <p class="lunch-time">
-            <span>月〜木</span> 11:00 – 15:00 <small>(14:00 L.O.)</small><br>
-            <span>金・土</span> 11:00 – 23:00 <small>通し営業</small><br>
-            <span>日・祝</span> 11:00 – 22:00 <small>通し営業</small>
+            月〜土・祝前日　11:00–23:00<br>
+            <small>料理ラストオーダー 22:00／ドリンクラストオーダー 22:30</small><br>
+            日・祝　11:00–22:00<br>
+            <small>料理ラストオーダー 21:00／ドリンクラストオーダー 21:30</small><br>
+            不定休
           </p>
           <p class="note">
-            ※ スムージー・サラダのご提供はランチタイムのみとなります。<br>
-            ※ ご予算の目安：ランチ ¥1,000〜／ディナー ¥3,000〜
+            ※ スムージー・サラダのご提供はランチタイムのみとなります。当日の受付はお電話でご確認ください。
           </p>
         </div>
       </div>
@@ -1100,7 +1114,7 @@ button { font: inherit; }
       <p class="lead">
         歓送迎会や周年の集い、季節のお祝いに。
         カウンター席・テーブル席を備えた五十席の店内を、まるごとお使いいただけます。
-        人数・ご予算・お日にちに合わせて設えをご相談いただけますので、
+        人数やお日にちに合わせて設えをご相談いただけますので、
         まずはお気軽にお申し付けくださいませ。
       </p>
       <p class="note">※ ご予約状況により、承れない日程もございます。あらかじめご了承ください。</p>
@@ -1139,7 +1153,7 @@ button { font: inherit; }
         <li class="reserve-card">
           <h3>Instagram</h3>
           <p>最新のビールのご案内も掲載しております。DMからもお問い合わせいただけます。</p>
-          <a class="btn btn-onDark" href="https://www.instagram.com/ikbbrewery/" target="_blank" rel="noopener">@ikbbrewery</a>
+          <a class="btn btn-onDark" href="https://www.instagram.com/nihonbashi_brewery_ikb/" target="_blank" rel="noopener">@nihonbashi_brewery_ikb</a>
         </li>
       </ul>
     </div>
@@ -1170,9 +1184,10 @@ button { font: inherit; }
           <div class="info-row">
             <dt>営業時間</dt>
             <dd>
-              <span class="hours-day">月〜木</span> 11:00–15:00 <small>(14:00 L.O.)</small> ／ 17:00–23:00 <small>(22:00 L.O.)</small><br>
-              <span class="hours-day">金・土</span> 11:00–23:00 <small>(22:00 L.O.)</small><br>
-              <span class="hours-day">日・祝</span> 11:00–22:00 <small>(21:00 L.O.)</small>
+              月〜土・祝前日 11:00–23:00<br>
+              <span class="info-sub">料理ラストオーダー 22:00／ドリンクラストオーダー 22:30</span><br>
+              日・祝 11:00–22:00<br>
+              <span class="info-sub">料理ラストオーダー 21:00／ドリンクラストオーダー 21:30</span>
             </dd>
           </div>
           <div class="info-row">
@@ -1180,10 +1195,19 @@ button { font: inherit; }
             <dd>不定休</dd>
           </div>
           <div class="info-row">
-            <dt>ご予算の目安</dt>
-            <!-- 要記入：仮の数値です。実際の客単価に差し替えのうえ、
-                 Lunch セクションの注記と <head> 内 JSON-LD の priceRange も合わせてご更新ください -->
-            <dd>ランチ ¥1,000〜／ディナー ¥3,000〜<br><span class="info-sub">※ 目安の金額でございます</span></dd>
+            <dt>お支払い</dt>
+            <dd>カード可（VISA、Master）<br>QRコード決済可（PayPay）<br>電子マネー不可</dd>
+          </div>
+          <div class="info-row">
+            <dt>喫煙</dt>
+            <dd>全席禁煙</dd>
+          </div>
+          <div class="info-row">
+            <dt>SNS</dt>
+            <dd>
+              <a href="https://www.instagram.com/nihonbashi_brewery_ikb/" target="_blank" rel="noopener">Instagram @nihonbashi_brewery_ikb</a><br>
+              <a href="https://x.com/ikbbrewery" target="_blank" rel="noopener">X @ikbbrewery</a>
+            </dd>
           </div>
           <div class="info-row">
             <dt>席数</dt>
