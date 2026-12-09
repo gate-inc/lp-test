@@ -48,4 +48,20 @@
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   -->
+  <url><loc>https://gate-inc.github.io/lp-test/en/</loc></url>
+  <url><loc>https://gate-inc.github.io/lp-test/zh/</loc></url>
+  <url><loc>https://gate-inc.github.io/lp-test/ko/</loc></url>
+  <url><loc>https://gate-inc.github.io/lp-test/en/tokyo-craft-beer.html</loc></url>
+  <url><loc>https://gate-inc.github.io/lp-test/zh/tokyo-craft-beer.html</loc></url>
+  <url><loc>https://gate-inc.github.io/lp-test/ko/tokyo-craft-beer.html</loc></url>
+  <url><loc>https://gate-inc.github.io/lp-test/matsushima/</loc></url>
+  <url><loc>https://gate-inc.github.io/lp-test/matsushima/column-1-ningyocho-kamado-lunch.html</loc></url>
+  <url><loc>https://gate-inc.github.io/lp-test/matsushima/column-2-ningyocho-izakaya.html</loc></url>
+  <url><loc>https://gate-inc.github.io/lp-test/matsushima/column-3-ningyocho-banquet.html</loc></url>
+  <url><loc>https://gate-inc.github.io/lp-test/matsushima/en/</loc></url>
+  <url><loc>https://gate-inc.github.io/lp-test/matsushima/zh/</loc></url>
+  <url><loc>https://gate-inc.github.io/lp-test/matsushima/ko/</loc></url>
+  <url><loc>https://gate-inc.github.io/lp-test/matsushima/en/kamado-tuna-set.html</loc></url>
+  <url><loc>https://gate-inc.github.io/lp-test/matsushima/zh/kamado-tuna-set.html</loc></url>
+  <url><loc>https://gate-inc.github.io/lp-test/matsushima/ko/kamado-tuna-set.html</loc></url>
 </urlset>
