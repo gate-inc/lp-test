@@ -4,9 +4,14 @@ if (video) {
   const status = document.querySelector('.movie-status');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let manuallyPaused = false;
+  const copy = ({
+    en: ['▷　Play', 'Ⅱ　Pause', 'Play the video', 'Pause the video', 'Showing the photo'],
+    'zh-Hans': ['▷　播放', 'Ⅱ　停止', '播放影像', '停止影像', '正在显示照片'],
+    ko: ['▷　재생', 'Ⅱ　정지', '영상 재생', '영상 정지', '사진을 표시 중']
+  })[document.documentElement.lang] || ['▷　再生', 'Ⅱ　停止', '映像を再生', '映像を停止', '写真を表示中'];
   function paint() {
-    control.textContent = video.paused ? '▷　再生' : 'Ⅱ　停止';
-    control.setAttribute('aria-label', video.paused ? '映像を再生' : '映像を停止');
+    control.textContent = video.paused ? copy[0] : copy[1];
+    control.setAttribute('aria-label', video.paused ? copy[2] : copy[3]);
   }
   async function start() {
     try {
@@ -14,7 +19,7 @@ if (video) {
       status.textContent = '';
     } catch (error) {
       if (error.name !== 'AbortError' && error.name !== 'NotAllowedError')
-        status.textContent = '写真を表示中';
+        status.textContent = copy[4];
     }
     paint();
   }
@@ -32,7 +37,7 @@ if (video) {
   function showPoster() {
     video.hidden = true;
     control.hidden = true;
-    status.textContent = '写真を表示中';
+    status.textContent = copy[4];
   }
   video.addEventListener('error', showPoster);
   reduced.addEventListener('change', preferences);

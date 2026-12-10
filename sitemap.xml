@@ -48,4 +48,49 @@
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   -->
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/en/index.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/en/tokyo-craft-beer.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/matsushima/en/index.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/zh/index.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/zh/tokyo-craft-beer.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/matsushima/zh/index.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/ko/index.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/ko/tokyo-craft-beer.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gate-inc.github.io/lp-test/matsushima/ko/index.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

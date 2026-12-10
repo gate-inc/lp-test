@@ -49,3 +49,25 @@ figure{margin:0 0 36px;position:relative}figure img{width:100%;height:auto;objec
 .matsu .intro{padding:80px 10%;grid-template-columns:36% 1fr;gap:8%}
 .matsu .intro img{max-height:560px}
 @media(max-width:760px){.matsu .opening{height:auto;min-height:0;grid-template-columns:18% 1fr}.matsu .wordmark{grid-row:1}.matsu .wordmark .logo{width:38px}.matsu .visual{margin-top:88px;height:auto;aspect-ratio:3/4}.matsu .visual .poster{object-fit:contain}.matsu .mast{left:18%;padding:16px 5%;height:88px;gap:10px}.matsu .intro{padding:44px 6%;grid-template-columns:32% 1fr;gap:5%}.matsu .intro img{max-height:360px}}
+
+/* Language switcher sits on its own footer row so the mobile header is unchanged. */
+.langs{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;margin:0;font-size:13px;line-height:1.4;max-width:100%}
+.langs a{white-space:nowrap}
+footer>.langs{flex:1 0 100%;padding-top:2px}
+.gloss{display:block;margin-top:2px;font-size:13px;line-height:1.55;font-weight:400;color:#3c433c}
+.matsu .gloss{color:#e4dcc8}
+.guide-lead{font-size:17px;line-height:1.8;max-width:42em;margin:0 0 8px}
+.steps{margin:0 0 8px;padding-left:1.25em;max-width:42em}
+.steps li{margin:4px 0}
+.phrase{margin:12px 0;padding:8px 0 8px 14px;border-left:2px solid var(--accent);max-width:42em}
+.phrase b{display:block;font-weight:500}
+.menu-items li:has(.gloss){align-items:flex-start}
+.map-panel,.access-map{max-width:100%}
+.matsu .intro.intro-flat{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+.matsu .intro.intro-flat h2{writing-mode:horizontal-tb;display:block;text-align:left;font-size:clamp(28px,3.2vw,46px);letter-spacing:.01em;line-height:1.35;margin:0 0 16px}
+.matsu .intro.intro-flat .intro-copy{text-align:left}
+@media(max-width:760px){
+  .matsu .intro.intro-flat{grid-template-columns:1fr}
+  .langs{font-size:14px}
+  .guide-lead{font-size:16px}
+}
