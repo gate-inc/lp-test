@@ -121,7 +121,7 @@ python3 -m http.server 8000
 | サービス | 状態 |
 |---|---|
 | ネット予約 | Toreta https://yoyaku.toreta.in/ikbbrewery/ |
-| Instagram | https://www.instagram.com/ikbbrewery/ |
+| Instagram | https://www.instagram.com/nihonbashi_brewery_ikb/ |
 | 食べログ | https://tabelog.com/tokyo/A1305/A130501/13305524/ |
 | Indeed | 直接投稿で運用中（管理画面は要ログイン・閲覧不可） |
 | Airワーク採用管理 | 運用中（管理画面は要ログイン・閲覧不可） |
