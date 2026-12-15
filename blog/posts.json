@@ -1,0 +1,4 @@
+{
+  "note": "posts が1件以上になったら docs/blog-howto.md の手順で、ナビ・フッター・サイトマップを更新し、noindex を外す。",
+  "posts": []
+}
