@@ -32,9 +32,9 @@ python3 -m http.server 8000
 池袋は `jobs.html` と `recruit.html`、`recruit-hall.html`、`recruit-kitchen.html`、`recruit-staff.html`。
 人形町は `matsushima/jobs.html`、`matsushima/jobs-part.html`、`matsushima/jobs-full.html`。
 
-給与・勤務時間・福利厚生の金額は載せていません。確定値が手元にないためです。
-オーナーから実数値が届くまで、金額を書かないでください。届いたら、ページ本文と
-JobPosting の `baseSalary` を同じ値にします。
+アルバイト・パートは時給 1,300円〜。正社員は月給 35万円〜45万円（基本給と固定残業代の総額）です。
+2026-12-15 にオーナーが確認した条件だけを書いています。ページ本文と JobPosting の
+`baseSalary` は同じ値にしてください。
 
 ブログの足し方は `docs/blog-howto.md` です。記事が0件のあいだ、ナビとサイトマップには出しません。
 
