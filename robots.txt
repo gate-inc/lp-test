@@ -1,8 +1,9 @@
 User-agent: *
 Allow: /
 
-# 求人3ページは労働条件が暫定値のため、各ページの <meta name="robots" content="noindex">
-# でインデックスを止めています。実際の条件に差し替えたらそのメタタグを削除してください。
-# （ここでは Disallow しません。クロールを止めると noindex 自体が読まれないためです）
+# このファイルは https://gate-inc.github.io/lp-test/robots.txt として配信されます。
+# GitHub Pages のプロジェクトサイトでは、クローラが読む robots.txt は
+# ドメイン直下の https://gate-inc.github.io/robots.txt です。
+# ここにある robots.txt は、プロジェクト配下を直接開いたときの参考です。
 
 Sitemap: https://gate-inc.github.io/lp-test/sitemap.xml
